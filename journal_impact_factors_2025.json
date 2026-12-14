@@ -736,7 +736,7 @@
         "value": 8.7,
         "source_line": "BMC Medicine                                               1741-7015   SCIE         38473           8.7       8.3           Q1"
       },
-      "paper_count": 1
+      "paper_count": 2
     },
     {
       "journal": "BMC microbiology",
@@ -757,7 +757,7 @@
         "source_line": "BMC MICROBIOLOGY                                             1471-2180   SCIE       23342           5.4        4.2          Q1"
       },
       "source_type": "publisher",
-      "paper_count": 8
+      "paper_count": 9
     },
     {
       "journal": "BMC research notes",
@@ -928,6 +928,26 @@
         "source_line": "CANCER CELL                                                              1878-3686   SCIE         64398           56.1       44.5         Q1"
       },
       "paper_count": 8
+    },
+    {
+      "journal": "Cancer cell international",
+      "journal_id": "cancer-cell-international",
+      "issn": [
+        "1475-2867"
+      ],
+      "jif_2025": 7.0,
+      "metric_year": 2025,
+      "source_url": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
+      "status": "reported_secondary",
+      "checked_on": "2026-09-17",
+      "previous_snapshot_jif": 6.0,
+      "source_row": {
+        "title": "Cancer Cell International",
+        "issn": "1475-2867",
+        "value": 7.0,
+        "source_line": "Cancer Cell International                                  1475-2867   SCIE       18851           7.0        6.0          Q1"
+      },
+      "paper_count": 1
     },
     {
       "journal": "Cancer Discovery",
@@ -1863,7 +1883,7 @@
         "value": 11.2,
         "source_line": "EBioMedicine                                       2352-3964   SCIE       38337          11.2       10.8          Q1"
       },
-      "paper_count": 4
+      "paper_count": 5
     },
     {
       "journal": "Ecancermedicalscience",
@@ -2239,7 +2259,7 @@
         "source_line": "Frontiers in Cellular and Infection Microbiology     2235-2988   SCIE         52581           5.5        4.8          Q1"
       },
       "source_type": "publisher",
-      "paper_count": 25
+      "paper_count": 27
     },
     {
       "journal": "Frontiers in immunology",
@@ -2260,7 +2280,7 @@
         "source_line": "Frontiers in Immunology                                    1664-3224   SCIE       284485          7.0        5.9          Q1"
       },
       "source_type": "publisher",
-      "paper_count": 35
+      "paper_count": 39
     },
     {
       "journal": "Frontiers in microbiology",
@@ -2281,7 +2301,7 @@
         "source_line": "Frontiers in Microbiology                             1664-302X   SCIE         199597          5.8       4.5           Q1"
       },
       "source_type": "publisher",
-      "paper_count": 21
+      "paper_count": 23
     },
     {
       "journal": "Frontiers in Oncology",
@@ -2489,7 +2509,7 @@
         "value": 24.6,
         "source_line": "GUT                                                    1468-3288   SCIE       66773          24.6       25.8          Q1"
       },
-      "paper_count": 5
+      "paper_count": 6
     },
     {
       "journal": "Gut and Liver",
@@ -2531,7 +2551,7 @@
         "value": 15.3,
         "source_line": "Gut Microbes                                                          1949-0984   SCIE       29335          15.3      11.0           Q1"
       },
-      "paper_count": 22
+      "paper_count": 23
     },
     {
       "journal": "Gut pathogens",
@@ -2926,7 +2946,7 @@
         "source_line": "INTERNATIONAL JOURNAL OF MOLECULAR SCIENCES                    1422-0067   SCIE       565688          5.6        4.9          Q1"
       },
       "source_type": "publisher",
-      "paper_count": 19
+      "paper_count": 20
     },
     {
       "journal": "International journal of nanomedicine",
@@ -3595,7 +3615,7 @@
         "value": 6.7,
         "source_line": "Journal of Oral Microbiology                                     2000-2297   SCIE       2992            6.7        5.5          Q1"
       },
-      "paper_count": 5
+      "paper_count": 6
     },
     {
       "journal": "Journal of ovarian research",
@@ -3762,7 +3782,7 @@
         "source_line": "Journal of Translational Medicine                                 1479-5876   SCIE       45171           9.7        7.5          Q1"
       },
       "source_type": "publisher",
-      "paper_count": 19
+      "paper_count": 22
     },
     {
       "journal": "Life (Basel, Switzerland)",
@@ -4029,7 +4049,7 @@
         "value": 14.9,
         "source_line": "Microbiome                                                            2049-2618   SCIE       35895          14.9      12.7           Q1"
       },
-      "paper_count": 6
+      "paper_count": 7
     },
     {
       "journal": "Microorganisms",
@@ -4257,7 +4277,7 @@
         "value": 5.2,
         "source_line": "mSystems                                                        2379-5077   SCIE         15422           5.2       4.6           Q2"
       },
-      "paper_count": 7
+      "paper_count": 8
     },
     {
       "journal": "Nano Letters",
@@ -5930,6 +5950,17 @@
       "paper_count": 1
     },
     {
+      "journal": "Medical image analysis",
+      "jif_2025": 14.0,
+      "metric_year": 2025,
+      "release_year": 2026,
+      "checked_on": "2026-12-14",
+      "source_url": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
+      "status": "reported_secondary",
+      "source_type": "institutional JCR reproduction",
+      "paper_count": 1
+    },
+    {
       "journal": "Cancer treatment reviews",
       "jif_2025": 10.6,
       "metric_year": 2025,
@@ -5963,6 +5994,17 @@
       "paper_count": 1
     },
     {
+      "journal": "Nature reviews. Urology",
+      "jif_2025": 13.6,
+      "metric_year": 2025,
+      "release_year": 2026,
+      "checked_on": "2026-12-14",
+      "source_url": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
+      "status": "reported_secondary",
+      "source_type": "institutional JCR reproduction",
+      "paper_count": 1
+    },
+    {
       "journal": "Microbiological research",
       "jif_2025": 8.5,
       "metric_year": 2025,
@@ -5990,6 +6032,28 @@
       "metric_year": 2025,
       "release_year": 2026,
       "checked_on": "2026-11-19",
+      "source_url": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
+      "status": "reported_secondary",
+      "source_type": "institutional JCR reproduction",
+      "paper_count": 1
+    },
+    {
+      "journal": "Nature reviews. Neurology",
+      "jif_2025": 31.2,
+      "metric_year": 2025,
+      "release_year": 2026,
+      "checked_on": "2026-12-14",
+      "source_url": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
+      "status": "reported_secondary",
+      "source_type": "institutional JCR reproduction",
+      "paper_count": 1
+    },
+    {
+      "journal": "Genes & diseases",
+      "jif_2025": 14.6,
+      "metric_year": 2025,
+      "release_year": 2026,
+      "checked_on": "2026-12-14",
       "source_url": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf",
       "status": "reported_secondary",
       "source_type": "institutional JCR reproduction",
